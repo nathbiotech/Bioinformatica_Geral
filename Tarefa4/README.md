@@ -1,6 +1,6 @@
 # Docking Molecular
 
-Estrutura no PDB (Protein Data Bank): [1PN4](https://www.10xgenomics.com/datasets/40k-mixture-of-cells-dissociated-from-4-fixed-mouse-tissues-using-manual-dissociation-multiplexed-samples-4-probe-barcodes-1-standard](https://www.rcsb.org/structure/1PN4))
+Estrutura no PDB (Protein Data Bank): [1PN4](https://www.rcsb.org/structure/1PN4)
 
 ## Programas e Bibliotecas
 
