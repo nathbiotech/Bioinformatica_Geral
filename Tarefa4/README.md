@@ -29,10 +29,6 @@ Pacotes do R
 
 ## Script
 
-O código abaixo reúne as etapas de processamento, integração,
-clusterização, diagnóstico, anotação e geração das figuras descritas
-neste README.
-
 ``` r
 # ----------------------------- 1. PARÂMETROS ---------------------------------
 PDB_ID        <- "1PN4"
