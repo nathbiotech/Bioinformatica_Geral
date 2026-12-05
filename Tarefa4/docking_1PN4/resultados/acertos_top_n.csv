@@ -1,0 +1,6 @@
+"condicao","scoring","ligante","receptor","top1","top5","top10","rmsd_top1_medio","rmsd_top1_dp","menor_rmsd_medio","energia_top1_media","energia_top1_dp","top1_abaixo_cutoff"
+"vina | lig. flexível | rec. Gln187 flexível","vina","flexível","Gln187 flexível",2,4,5,4.44178726710614,3.06527264565768,1.43525991982991,-7.9166,0.335693759250899,2
+"vina | lig. flexível | rec. rígido","vina","flexível","rígido",2,3,5,7.4499514014302,5.19805491421969,2.14633877793973,-8.31,0.435400390445392,1
+"vina | lig. rígido | rec. rígido","vina","rígido","rígido",5,5,5,0.339450046718342,0.0304315307202446,0.339450046718342,-19.3042,0.0680345500462819,5
+"vinardo | lig. flexível | rec. rígido","vinardo","flexível","rígido",1,5,5,8.72927006472049,2.65363277269139,6.07065527013593,-5.5948,0.963344279061229,0
+"vinardo | lig. rígido | rec. rígido","vinardo","rígido","rígido",5,5,5,0.28709548353582,0,0.28709548353582,-14.723,0,5

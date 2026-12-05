@@ -1,0 +1,866 @@
+dados/ligante_cristal.pdb
+ OpenBabel12042620173D
+
+114116  0  0  1  0  0  0  0  0999 V2000
+ -102.0880   80.6800   62.6960 O   0  0  0  0  0  0  0  0  0  0  0  0
+ -100.9690   79.5020   63.4570 C   0  0  1  0  0  0  0  0  0  0  0  0
+ -101.1410   78.1810   62.7940 C   0  0  0  0  0  0  0  0  0  0  0  0
+ -100.3020   76.7450   63.3780 O   0  0  0  0  0  0  0  0  0  0  0  0
+ -101.9230   78.0810   61.7380 N   0  0  0  0  0  0  0  0  0  0  0  0
+ -102.0120   76.8670   60.9710 C   0  0  0  0  0  0  0  0  0  0  0  0
+ -100.8570   76.9740   59.9580 C   0  0  0  0  0  0  0  0  0  0  0  0
+ -100.8060   75.7830   59.0020 C   0  0  0  0  0  0  0  0  0  0  0  0
+ -101.1630   74.6790   59.3240 O   0  0  0  0  0  0  0  0  0  0  0  0
+ -100.3440   75.9550   57.7570 N   0  0  0  0  0  0  0  0  0  0  0  0
+ -100.2640   74.8930   56.7870 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -99.2490   73.7740   57.1080 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -97.4830   74.0430   56.6640 S   0  0  0  0  0  0  0  0  0  0  0  0
+  -97.2760   73.7930   54.9260 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -98.1530   73.3490   54.2140 O   0  0  0  0  0  0  0  0  0  0  0  0
+  -95.9530   74.1990   54.3870 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -95.5370   73.9340   52.9720 C   0  0  2  0  0  0  0  0  0  0  0  0
+  -95.6870   72.5270   52.7670 O   0  0  0  0  0  0  0  0  0  0  0  0
+  -94.1590   74.0330   52.3870 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -93.7720   75.4730   52.2340 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -94.3130   76.1630   51.0230 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -93.2190   77.1600   50.6980 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -91.9370   76.5460   50.1630 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -91.5840   77.1190   48.7920 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -90.7540   76.1400   48.0090 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -99.5200   80.0290   63.3740 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -99.0150   80.1600   61.9310 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -98.6000   79.1460   64.2370 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -99.5590   81.4200   63.9620 C   0  0  0  0  0  0  0  0  0  0  0  0
+ -100.3660   81.3970   65.1340 O   0  0  0  0  0  0  0  0  0  0  0  0
+  -99.8510   82.0690   66.4850 P   0  0  2  0  0  0  0  0  0  0  0  0
+  -98.5050   81.3540   66.8680 O   0  0  0  0  0  0  0  0  0  0  0  0
+ -100.9600   81.9560   67.6180 O   0  0  0  0  0  0  0  0  0  0  0  0
+  -99.3610   83.5430   66.1080 O   0  0  0  0  0  0  0  0  0  0  0  0
+ -100.1990   84.7850   66.6310 P   0  0  2  0  0  0  0  0  0  0  0  0
+  -99.8130   85.1110   68.1430 O   0  0  0  0  0  0  0  0  0  0  0  0
+ -101.7310   84.4340   66.3650 O   0  0  0  0  0  0  0  0  0  0  0  0
+  -99.8170   85.9600   65.6000 O   0  0  0  0  0  0  0  0  0  0  0  0
+  -98.6460   86.7290   65.5890 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -98.8350   87.7150   64.4370 C   0  0  1  0  0  0  0  0  0  0  0  0
+  -98.8420   87.0100   63.2030 O   0  0  0  0  0  0  0  0  0  0  0  0
+ -100.0020   87.2740   62.4680 C   0  0  1  0  0  0  0  0  0  0  0  0
+ -100.4420   85.9680   61.9960 N   0  0  0  0  0  0  0  0  0  0  0  0
+ -101.0020   84.9600   62.7420 C   0  0  0  0  0  0  0  0  0  0  0  0
+ -101.2760   83.9180   61.9360 N   0  0  0  0  0  0  0  0  0  0  0  0
+ -100.8830   84.2430   60.6890 C   0  0  0  0  0  0  0  0  0  0  0  0
+ -100.3440   85.5280   60.7170 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -99.8560   86.1170   59.6020 N   0  0  0  0  0  0  0  0  0  0  0  0
+  -99.8970   85.4290   58.4270 C   0  0  0  0  0  0  0  0  0  0  0  0
+ -100.4330   84.1560   58.3610 N   0  0  0  0  0  0  0  0  0  0  0  0
+ -100.9190   83.5430   59.4920 C   0  0  0  0  0  0  0  0  0  0  0  0
+ -101.4160   82.3060   59.4310 N   0  0  0  0  0  0  0  0  0  0  0  0
+ -101.0140   87.9750   63.3700 C   0  0  2  0  0  0  0  0  0  0  0  0
+ -101.6800   89.0130   62.6670 O   0  0  0  0  0  0  0  0  0  0  0  0
+ -100.1220   88.5410   64.4280 C   0  0  2  0  0  0  0  0  0  0  0  0
+  -99.7920   89.8060   63.9230 O   0  0  0  0  0  0  0  0  0  0  0  0
+ -100.0220   91.1530   64.7940 P   0  0  0  0  0  0  0  0  0  0  0  0
+  -99.4740   92.3800   64.0230 O   0  0  0  0  0  0  0  0  0  0  0  0
+  -99.2870   91.0020   66.1570 O   0  0  0  0  0  0  0  0  0  0  0  0
+ -101.5120   91.2100   64.9680 O   0  0  0  0  0  0  0  0  0  0  0  0
+ -102.9966   80.3447   62.7506 H   0  0  0  0  0  0  0  0  0  0  0  0
+ -101.1930   79.3781   64.4959 H   0  0  0  0  0  0  0  0  0  0  0  0
+ -102.4616   78.8590   61.4662 H   0  0  0  0  0  0  0  0  0  0  0  0
+ -102.9539   76.8047   60.4672 H   0  0  0  0  0  0  0  0  0  0  0  0
+ -101.9419   75.9909   61.5812 H   0  0  0  0  0  0  0  0  0  0  0  0
+  -99.9328   77.0230   60.4950 H   0  0  0  0  0  0  0  0  0  0  0  0
+ -101.0183   77.8548   59.3723 H   0  0  0  0  0  0  0  0  0  0  0  0
+ -100.0434   76.8539   57.4908 H   0  0  0  0  0  0  0  0  0  0  0  0
+  -99.9917   75.3252   55.8468 H   0  0  0  0  0  0  0  0  0  0  0  0
+ -101.2261   74.4248   56.7842 H   0  0  0  0  0  0  0  0  0  0  0  0
+  -99.5744   72.8941   56.5934 H   0  0  0  0  0  0  0  0  0  0  0  0
+  -99.2468   73.7185   58.1766 H   0  0  0  0  0  0  0  0  0  0  0  0
+  -95.2223   73.7200   55.0047 H   0  0  0  0  0  0  0  0  0  0  0  0
+  -96.0357   75.2658   54.3918 H   0  0  0  0  0  0  0  0  0  0  0  0
+  -96.1089   74.7249   52.5335 H   0  0  0  0  0  0  0  0  0  0  0  0
+  -95.0282   72.0511   53.2965 H   0  0  0  0  0  0  0  0  0  0  0  0
+  -94.1457   73.5582   51.4282 H   0  0  0  0  0  0  0  0  0  0  0  0
+  -93.4634   73.5487   53.0401 H   0  0  0  0  0  0  0  0  0  0  0  0
+  -92.7040   75.5240   52.1922 H   0  0  0  0  0  0  0  0  0  0  0  0
+  -94.1973   75.9809   53.0743 H   0  0  0  0  0  0  0  0  0  0  0  0
+  -95.2360   76.6588   51.2403 H   0  0  0  0  0  0  0  0  0  0  0  0
+  -94.5364   75.4966   50.2163 H   0  0  0  0  0  0  0  0  0  0  0  0
+  -92.9826   77.6982   51.5921 H   0  0  0  0  0  0  0  0  0  0  0  0
+  -93.6023   77.7847   49.9184 H   0  0  0  0  0  0  0  0  0  0  0  0
+  -92.0659   75.4873   50.0767 H   0  0  0  0  0  0  0  0  0  0  0  0
+  -91.1418   76.7737   50.8418 H   0  0  0  0  0  0  0  0  0  0  0  0
+  -91.0304   78.0255   48.9213 H   0  0  0  0  0  0  0  0  0  0  0  0
+  -92.4889   77.3124   48.2547 H   0  0  0  0  0  0  0  0  0  0  0  0
+  -89.8457   75.9393   48.5378 H   0  0  0  0  0  0  0  0  0  0  0  0
+  -90.5241   76.5544   47.0497 H   0  0  0  0  0  0  0  0  0  0  0  0
+  -91.3015   75.2295   47.8822 H   0  0  0  0  0  0  0  0  0  0  0  0
+  -98.9732   79.1913   61.4784 H   0  0  0  0  0  0  0  0  0  0  0  0
+  -98.0374   80.5951   61.9333 H   0  0  0  0  0  0  0  0  0  0  0  0
+  -99.6822   80.7850   61.3750 H   0  0  0  0  0  0  0  0  0  0  0  0
+  -98.5667   78.1582   63.8271 H   0  0  0  0  0  0  0  0  0  0  0  0
+  -98.9800   79.1049   65.2364 H   0  0  0  0  0  0  0  0  0  0  0  0
+  -97.6140   79.5613   64.2472 H   0  0  0  0  0  0  0  0  0  0  0  0
+  -99.9773   82.1004   63.2500 H   0  0  0  0  0  0  0  0  0  0  0  0
+  -98.5680   81.7401   64.2077 H   0  0  0  0  0  0  0  0  0  0  0  0
+ -101.1797   81.0225   67.7634 H   0  0  0  0  0  0  0  0  0  0  0  0
+ -102.0097   83.7260   66.9666 H   0  0  0  0  0  0  0  0  0  0  0  0
+  -97.7903   86.1097   65.4181 H   0  0  0  0  0  0  0  0  0  0  0  0
+  -98.4813   87.2260   66.5221 H   0  0  0  0  0  0  0  0  0  0  0  0
+  -98.0190   88.3937   64.5728 H   0  0  0  0  0  0  0  0  0  0  0  0
+  -99.8596   87.9313   61.6358 H   0  0  0  0  0  0  0  0  0  0  0  0
+ -101.1834   84.9960   63.7573 H   0  0  0  0  0  0  0  0  0  0  0  0
+  -99.5213   85.8657   57.5707 H   0  0  0  0  0  0  0  0  0  0  0  0
+ -101.7621   81.8739   60.2451 H   0  0  0  0  0  0  0  0  0  0  0  0
+ -101.4366   81.8256   58.5719 H   0  0  0  0  0  0  0  0  0  0  0  0
+ -101.7890   87.3374   63.7411 H   0  0  0  0  0  0  0  0  0  0  0  0
+ -101.0250   89.6292   62.3035 H   0  0  0  0  0  0  0  0  0  0  0  0
+ -100.5629   88.5557   65.4028 H   0  0  0  0  0  0  0  0  0  0  0  0
+  -98.3294   90.9687   66.0060 H   0  0  0  0  0  0  0  0  0  0  0  0
+ -101.9355   91.3040   64.1004 H   0  0  0  0  0  0  0  0  0  0  0  0
+  1  2  1  0  0  0  0
+  1 61  1  0  0  0  0
+  2  3  1  0  0  0  0
+  2 26  1  0  0  0  0
+  2 62  1  1  0  0  0
+  3  4  2  0  0  0  0
+  3  5  1  0  0  0  0
+  5  6  1  0  0  0  0
+  5 63  1  0  0  0  0
+  6  7  1  0  0  0  0
+  6 64  1  0  0  0  0
+  6 65  1  0  0  0  0
+  7  8  1  0  0  0  0
+  7 66  1  0  0  0  0
+  7 67  1  0  0  0  0
+  8  9  2  0  0  0  0
+  8 10  1  0  0  0  0
+ 10 11  1  0  0  0  0
+ 10 68  1  0  0  0  0
+ 11 12  1  0  0  0  0
+ 11 69  1  0  0  0  0
+ 11 70  1  0  0  0  0
+ 12 13  1  0  0  0  0
+ 12 71  1  0  0  0  0
+ 12 72  1  0  0  0  0
+ 13 14  1  0  0  0  0
+ 14 15  2  0  0  0  0
+ 14 16  1  0  0  0  0
+ 16 17  1  0  0  0  0
+ 16 73  1  0  0  0  0
+ 16 74  1  0  0  0  0
+ 17 18  1  0  0  0  0
+ 17 19  1  0  0  0  0
+ 17 75  1  6  0  0  0
+ 18 76  1  0  0  0  0
+ 19 20  1  0  0  0  0
+ 19 77  1  0  0  0  0
+ 19 78  1  0  0  0  0
+ 20 21  1  0  0  0  0
+ 20 79  1  0  0  0  0
+ 20 80  1  0  0  0  0
+ 21 22  1  0  0  0  0
+ 21 81  1  0  0  0  0
+ 21 82  1  0  0  0  0
+ 22 23  1  0  0  0  0
+ 22 83  1  0  0  0  0
+ 22 84  1  0  0  0  0
+ 23 24  1  0  0  0  0
+ 23 85  1  0  0  0  0
+ 23 86  1  0  0  0  0
+ 24 25  1  0  0  0  0
+ 24 87  1  0  0  0  0
+ 24 88  1  0  0  0  0
+ 25 89  1  0  0  0  0
+ 25 90  1  0  0  0  0
+ 25 91  1  0  0  0  0
+ 26 27  1  0  0  0  0
+ 26 28  1  0  0  0  0
+ 26 29  1  0  0  0  0
+ 27 92  1  0  0  0  0
+ 27 93  1  0  0  0  0
+ 27 94  1  0  0  0  0
+ 28 95  1  0  0  0  0
+ 28 96  1  0  0  0  0
+ 28 97  1  0  0  0  0
+ 29 30  1  0  0  0  0
+ 29 98  1  0  0  0  0
+ 29 99  1  0  0  0  0
+ 30 31  1  0  0  0  0
+ 31 32  2  1  0  0  0
+ 31 33  1  0  0  0  0
+ 31 34  1  0  0  0  0
+ 33100  1  0  0  0  0
+ 34 35  1  0  0  0  0
+ 35 36  2  1  0  0  0
+ 35 37  1  0  0  0  0
+ 35 38  1  0  0  0  0
+ 37101  1  0  0  0  0
+ 38 39  1  0  0  0  0
+ 39 40  1  0  0  0  0
+ 39102  1  0  0  0  0
+ 39103  1  0  0  0  0
+ 40 41  1  0  0  0  0
+ 40 55  1  0  0  0  0
+ 40104  1  6  0  0  0
+ 41 42  1  0  0  0  0
+ 42 43  1  0  0  0  0
+ 42 53  1  0  0  0  0
+ 42105  1  6  0  0  0
+ 43 44  1  0  0  0  0
+ 43 47  1  0  0  0  0
+ 44 45  2  0  0  0  0
+ 44106  1  0  0  0  0
+ 45 46  1  0  0  0  0
+ 46 47  2  0  0  0  0
+ 46 51  1  0  0  0  0
+ 47 48  1  0  0  0  0
+ 48 49  2  0  0  0  0
+ 49 50  1  0  0  0  0
+ 49107  1  0  0  0  0
+ 50 51  2  0  0  0  0
+ 51 52  1  0  0  0  0
+ 52108  1  0  0  0  0
+ 52109  1  0  0  0  0
+ 53 54  1  0  0  0  0
+ 53 55  1  0  0  0  0
+ 53110  1  1  0  0  0
+ 54111  1  0  0  0  0
+ 55 56  1  0  0  0  0
+ 55112  1  1  0  0  0
+ 56 57  1  0  0  0  0
+ 57 58  2  0  0  0  0
+ 57 59  1  0  0  0  0
+ 57 60  1  0  0  0  0
+ 59113  1  0  0  0  0
+ 60114  1  0  0  0  0
+M  END
+>  <HEADER>
+    LYASE                                   12-JUN-03   1PN4              
+
+>  <TITLE>
+    CRYSTAL STRUCTURE OF 2-ENOYL-COA HYDRATASE 2 DOMAIN OF CANDIDA        
+   2 TROPICALIS MULTIFUNCTIONAL ENZYME TYPE 2 COMPLEXED WITH (3R)-        
+   3 HYDROXYDECANOYL-COA.                                                 
+
+>  <COMPND>
+    MOL_ID: 1;                                                            
+   2 MOLECULE: PEROXISOMAL HYDRATASE-DEHYDROGENASE-EPIMERASE;             
+   3 CHAIN: A, B, C, D;                                                   
+   4 FRAGMENT: 2-ENOYL-COA HYDRATASE 2 DOMAIN;                            
+   5 SYNONYM: HDE, MULTIFUNCTIONAL BETA-OXIDATION PROTEIN, MFP;           
+   6 EC: 4.2.1.-;                                                         
+   7 ENGINEERED: YES;                                                     
+   8 MUTATION: YES                                                        
+
+>  <SOURCE>
+    MOL_ID: 1;                                                            
+   2 ORGANISM_SCIENTIFIC: CANDIDA TROPICALIS;                             
+   3 ORGANISM_TAXID: 5482;                                                
+   4 GENE: FOX2;                                                          
+   5 EXPRESSION_SYSTEM: ESCHERICHIA COLI BL21;                            
+   6 EXPRESSION_SYSTEM_TAXID: 511693;                                     
+   7 EXPRESSION_SYSTEM_STRAIN: BL21;                                      
+   8 EXPRESSION_SYSTEM_VECTOR_TYPE: PLASMID;                              
+   9 EXPRESSION_SYSTEM_PLASMID: PET3A                                     
+
+>  <KEYWDS>
+    HOT-DOG FOLD, HYDRATASE 2 MOTIF, OXYANION HOLE, ENZYME-PRODUCT        
+   2 COMPLEX, LYASE                                                       
+
+>  <EXPDTA>
+    X-RAY DIFFRACTION                                                     
+
+>  <AUTHOR>
+    M.K.KOSKI,A.M.HAAPALAINEN,J.K.HILTUNEN,T.GLUMOFF                      
+
+>  <REVDAT>
+   6   16-AUG-23 1PN4    1       REMARK                                   
+   5   27-OCT-21 1PN4    1       REMARK SEQADV                            
+   4   24-JUL-19 1PN4    1       REMARK                                   
+   3   24-FEB-09 1PN4    1       VERSN                                    
+   2   08-JUN-04 1PN4    1       JRNL                                     
+   1   13-APR-04 1PN4    0                                                
+
+>  <JRNL>
+      AUTH   M.K.KOSKI,A.M.HAAPALAINEN,J.K.HILTUNEN,T.GLUMOFF             
+      TITL   A TWO-DOMAIN STRUCTURE OF ONE SUBUNIT EXPLAINS UNIQUE        
+      TITL 2 FEATURES OF EUKARYOTIC HYDRATASE 2.                          
+      REF    J.BIOL.CHEM.                  V. 279 24666 2004              
+      REFN                   ISSN 0021-9258                               
+      PMID   15051722                                                     
+      DOI    10.1074/JBC.M400293200                                       
+
+>  <REMARK>
+   2                                                                      
+   2 RESOLUTION.    2.35 ANGSTROMS.                                       
+   3                                                                      
+   3 REFINEMENT.                                                          
+   3   PROGRAM     : REFMAC 5.1                                           
+   3   AUTHORS     : MURSHUDOV,SKUBAK,LEBEDEV,PANNU,STEINER,              
+   3               : NICHOLLS,WINN,LONG,VAGIN                             
+   3                                                                      
+   3    REFINEMENT TARGET : ENGH & HUBER                                  
+   3                                                                      
+   3  DATA USED IN REFINEMENT.                                            
+   3   RESOLUTION RANGE HIGH (ANGSTROMS) : 2.35                           
+   3   RESOLUTION RANGE LOW  (ANGSTROMS) : 35.00                          
+   3   DATA CUTOFF            (SIGMA(F)) : 0.000                          
+   3   COMPLETENESS FOR RANGE        (%) : 96.4                           
+   3   NUMBER OF REFLECTIONS             : 47255                          
+   3                                                                      
+   3  FIT TO DATA USED IN REFINEMENT.                                     
+   3   CROSS-VALIDATION METHOD          : THROUGHOUT                      
+   3   FREE R VALUE TEST SET SELECTION  : RANDOM                          
+   3   R VALUE     (WORKING + TEST SET) : 0.174                           
+   3   R VALUE            (WORKING SET) : 0.171                           
+   3   FREE R VALUE                     : 0.225                           
+   3   FREE R VALUE TEST SET SIZE   (%) : NULL                            
+   3   FREE R VALUE TEST SET COUNT      : 2363                            
+   3                                                                      
+   3  FIT IN THE HIGHEST RESOLUTION BIN.                                  
+   3   TOTAL NUMBER OF BINS USED           : NULL                         
+   3   BIN RESOLUTION RANGE HIGH       (A) : NULL                         
+   3   BIN RESOLUTION RANGE LOW        (A) : NULL                         
+   3   REFLECTION IN BIN     (WORKING SET) : NULL                         
+   3   BIN COMPLETENESS (WORKING+TEST) (%) : NULL                         
+   3   BIN R VALUE           (WORKING SET) : NULL                         
+   3   BIN FREE R VALUE SET COUNT          : NULL                         
+   3   BIN FREE R VALUE                    : NULL                         
+   3                                                                      
+   3  NUMBER OF NON-HYDROGEN ATOMS USED IN REFINEMENT.                    
+   3   PROTEIN ATOMS            : 8426                                    
+   3   NUCLEIC ACID ATOMS       : 0                                       
+   3   HETEROGEN ATOMS          : 196                                     
+   3   SOLVENT ATOMS            : 465                                     
+   3                                                                      
+   3  B VALUES.                                                           
+   3   FROM WILSON PLOT           (A**2) : 30.14                          
+   3   MEAN B VALUE      (OVERALL, A**2) : NULL                           
+   3   OVERALL ANISOTROPIC B VALUE.                                       
+   3    B11 (A**2) : NULL                                                 
+   3    B22 (A**2) : NULL                                                 
+   3    B33 (A**2) : NULL                                                 
+   3    B12 (A**2) : NULL                                                 
+   3    B13 (A**2) : NULL                                                 
+   3    B23 (A**2) : NULL                                                 
+   3                                                                      
+   3  ESTIMATED OVERALL COORDINATE ERROR.                                 
+   3   ESU BASED ON R VALUE                            (A): NULL          
+   3   ESU BASED ON FREE R VALUE                       (A): NULL          
+   3   ESU BASED ON MAXIMUM LIKELIHOOD                 (A): NULL          
+   3   ESU FOR B VALUES BASED ON MAXIMUM LIKELIHOOD (A**2): NULL          
+   3                                                                      
+   3 CORRELATION COEFFICIENTS.                                            
+   3   CORRELATION COEFFICIENT FO-FC      : NULL                          
+   3   CORRELATION COEFFICIENT FO-FC FREE : NULL                          
+   3                                                                      
+   3  RMS DEVIATIONS FROM IDEAL VALUES        COUNT    RMS    WEIGHT      
+   3   BOND LENGTHS REFINED ATOMS        (A):  NULL ; 0.014 ;  NULL       
+   3   BOND LENGTHS OTHERS               (A):  NULL ;  NULL ;  NULL       
+   3   BOND ANGLES REFINED ATOMS   (DEGREES):  NULL ; 1.550 ;  NULL       
+   3   BOND ANGLES OTHERS          (DEGREES):  NULL ;  NULL ;  NULL       
+   3   TORSION ANGLES, PERIOD 1    (DEGREES):  NULL ;  NULL ;  NULL       
+   3   TORSION ANGLES, PERIOD 2    (DEGREES):  NULL ;  NULL ;  NULL       
+   3   TORSION ANGLES, PERIOD 3    (DEGREES):  NULL ;  NULL ;  NULL       
+   3   TORSION ANGLES, PERIOD 4    (DEGREES):  NULL ;  NULL ;  NULL       
+   3   CHIRAL-CENTER RESTRAINTS       (A**3):  NULL ;  NULL ;  NULL       
+   3   GENERAL PLANES REFINED ATOMS      (A):  NULL ;  NULL ;  NULL       
+   3   GENERAL PLANES OTHERS             (A):  NULL ;  NULL ;  NULL       
+   3   NON-BONDED CONTACTS REFINED ATOMS (A):  NULL ;  NULL ;  NULL       
+   3   NON-BONDED CONTACTS OTHERS        (A):  NULL ;  NULL ;  NULL       
+   3   NON-BONDED TORSION REFINED ATOMS  (A):  NULL ;  NULL ;  NULL       
+   3   NON-BONDED TORSION OTHERS         (A):  NULL ;  NULL ;  NULL       
+   3   H-BOND (X...Y) REFINED ATOMS      (A):  NULL ;  NULL ;  NULL       
+   3   H-BOND (X...Y) OTHERS             (A):  NULL ;  NULL ;  NULL       
+   3   POTENTIAL METAL-ION REFINED ATOMS (A):  NULL ;  NULL ;  NULL       
+   3   POTENTIAL METAL-ION OTHERS        (A):  NULL ;  NULL ;  NULL       
+   3   SYMMETRY VDW REFINED ATOMS        (A):  NULL ;  NULL ;  NULL       
+   3   SYMMETRY VDW OTHERS               (A):  NULL ;  NULL ;  NULL       
+   3   SYMMETRY H-BOND REFINED ATOMS     (A):  NULL ;  NULL ;  NULL       
+   3   SYMMETRY H-BOND OTHERS            (A):  NULL ;  NULL ;  NULL       
+   3   SYMMETRY METAL-ION REFINED ATOMS  (A):  NULL ;  NULL ;  NULL       
+   3   SYMMETRY METAL-ION OTHERS         (A):  NULL ;  NULL ;  NULL       
+   3                                                                      
+   3  ISOTROPIC THERMAL FACTOR RESTRAINTS.     COUNT   RMS    WEIGHT      
+   3   MAIN-CHAIN BOND REFINED ATOMS  (A**2):  NULL ;  NULL ;  NULL       
+   3   MAIN-CHAIN BOND OTHER ATOMS    (A**2):  NULL ;  NULL ;  NULL       
+   3   MAIN-CHAIN ANGLE REFINED ATOMS (A**2):  NULL ;  NULL ;  NULL       
+   3   MAIN-CHAIN ANGLE OTHER ATOMS   (A**2):  NULL ;  NULL ;  NULL       
+   3   SIDE-CHAIN BOND REFINED ATOMS  (A**2):  NULL ;  NULL ;  NULL       
+   3   SIDE-CHAIN BOND OTHER ATOMS    (A**2):  NULL ;  NULL ;  NULL       
+   3   SIDE-CHAIN ANGLE REFINED ATOMS (A**2):  NULL ;  NULL ;  NULL       
+   3   SIDE-CHAIN ANGLE OTHER ATOMS   (A**2):  NULL ;  NULL ;  NULL       
+   3   LONG RANGE B REFINED ATOMS     (A**2):  NULL ;  NULL ;  NULL       
+   3   LONG RANGE B OTHER ATOMS       (A**2):  NULL ;  NULL ;  NULL       
+   3                                                                      
+   3 ANISOTROPIC THERMAL FACTOR RESTRAINTS.    COUNT   RMS   WEIGHT       
+   3   RIGID-BOND RESTRAINTS          (A**2):  NULL ;  NULL ;  NULL       
+   3   SPHERICITY; FREE ATOMS         (A**2):  NULL ;  NULL ;  NULL       
+   3   SPHERICITY; BONDED ATOMS       (A**2):  NULL ;  NULL ;  NULL       
+   3                                                                      
+   3  NCS RESTRAINTS STATISTICS                                           
+   3   NUMBER OF DIFFERENT NCS GROUPS : NULL                              
+   3                                                                      
+   3  TLS DETAILS                                                         
+   3   NUMBER OF TLS GROUPS  : NULL                                       
+   3                                                                      
+   3  BULK SOLVENT MODELLING.                                             
+   3   METHOD USED : NULL                                                 
+   3   PARAMETERS FOR MASK CALCULATION                                    
+   3   VDW PROBE RADIUS   : NULL                                          
+   3   ION PROBE RADIUS   : NULL                                          
+   3   SHRINKAGE RADIUS   : NULL                                          
+   3                                                                      
+   3  OTHER REFINEMENT REMARKS: NULL                                      
+   4                                                                      
+   4 1PN4 COMPLIES WITH FORMAT V. 3.30, 13-JUL-11                         
+ 100                                                                      
+ 100 THIS ENTRY HAS BEEN PROCESSED BY RCSB ON 17-JUN-03.                  
+ 100 THE DEPOSITION ID IS D_1000019441.                                   
+ 200                                                                      
+ 200 EXPERIMENTAL DETAILS                                                 
+ 200  EXPERIMENT TYPE                : X-RAY DIFFRACTION                  
+ 200  DATE OF DATA COLLECTION        : 09-AUG-02                          
+ 200  TEMPERATURE           (KELVIN) : 100                                
+ 200  PH                             : 7.0                                
+ 200  NUMBER OF CRYSTALS USED        : 1                                  
+ 200                                                                      
+ 200  SYNCHROTRON              (Y/N) : Y                                  
+ 200  RADIATION SOURCE               : EMBL/DESY, HAMBURG                 
+ 200  BEAMLINE                       : X13                                
+ 200  X-RAY GENERATOR MODEL          : NULL                               
+ 200  MONOCHROMATIC OR LAUE    (M/L) : M                                  
+ 200  WAVELENGTH OR RANGE        (A) : 0.8019                             
+ 200  MONOCHROMATOR                  : TRIANGULAR MONOCHROMATOR           
+ 200  OPTICS                         : NULL                               
+ 200                                                                      
+ 200  DETECTOR TYPE                  : CCD                                
+ 200  DETECTOR MANUFACTURER          : MAR CCD 165 MM                     
+ 200  INTENSITY-INTEGRATION SOFTWARE : XDS, DENZO                         
+ 200  DATA SCALING SOFTWARE          : XDS                                
+ 200                                                                      
+ 200  NUMBER OF UNIQUE REFLECTIONS   : 47255                              
+ 200  RESOLUTION RANGE HIGH      (A) : 2.350                              
+ 200  RESOLUTION RANGE LOW       (A) : 35.000                             
+ 200  REJECTION CRITERIA  (SIGMA(I)) : 0.000                              
+ 200                                                                      
+ 200 OVERALL.                                                             
+ 200  COMPLETENESS FOR RANGE     (%) : 96.4                               
+ 200  DATA REDUNDANCY                : 3.000                              
+ 200  R MERGE                    (I) : 0.06400                            
+ 200  R SYM                      (I) : NULL                               
+ 200  <I/SIGMA(I)> FOR THE DATA SET  : 12.1000                            
+ 200                                                                      
+ 200 IN THE HIGHEST RESOLUTION SHELL.                                     
+ 200  HIGHEST RESOLUTION SHELL, RANGE HIGH (A) : 2.35                     
+ 200  HIGHEST RESOLUTION SHELL, RANGE LOW  (A) : 2.50                     
+ 200  COMPLETENESS FOR SHELL     (%) : 90.1                               
+ 200  DATA REDUNDANCY IN SHELL       : 2.90                               
+ 200  R MERGE FOR SHELL          (I) : 0.23200                            
+ 200  R SYM FOR SHELL            (I) : NULL                               
+ 200  <I/SIGMA(I)> FOR SHELL         : 4.530                              
+ 200                                                                      
+ 200 DIFFRACTION PROTOCOL: SINGLE WAVELENGTH                              
+ 200 METHOD USED TO DETERMINE THE STRUCTURE: MOLECULAR REPLACEMENT        
+ 200 SOFTWARE USED: CNS                                                   
+ 200 STARTING MODEL: SUBUNIT D OF PDB ENTRY 1PN2                          
+ 200                                                                      
+ 200 REMARK: NULL                                                         
+ 280                                                                      
+ 280 CRYSTAL                                                              
+ 280 SOLVENT CONTENT, VS   (%): 48.53                                     
+ 280 MATTHEWS COEFFICIENT, VM (ANGSTROMS**3/DA): 2.39                     
+ 280                                                                      
+ 280 CRYSTALLIZATION CONDITIONS: PEG 2000 MME, HEPES, TRANS-2-DECENOYL    
+ 280  -COA, PH 7.0, VAPOR DIFFUSION, HANGING DROP, TEMPERATURE 277K       
+ 290                                                                      
+ 290 CRYSTALLOGRAPHIC SYMMETRY                                            
+ 290 SYMMETRY OPERATORS FOR SPACE GROUP: P 1 21 1                         
+ 290                                                                      
+ 290      SYMOP   SYMMETRY                                                
+ 290     NNNMMM   OPERATOR                                                
+ 290       1555   X,Y,Z                                                   
+ 290       2555   -X,Y+1/2,-Z                                             
+ 290                                                                      
+ 290     WHERE NNN -> OPERATOR NUMBER                                     
+ 290           MMM -> TRANSLATION VECTOR                                  
+ 290                                                                      
+ 290 CRYSTALLOGRAPHIC SYMMETRY TRANSFORMATIONS                            
+ 290 THE FOLLOWING TRANSFORMATIONS OPERATE ON THE ATOM/HETATM             
+ 290 RECORDS IN THIS ENTRY TO PRODUCE CRYSTALLOGRAPHICALLY                
+ 290 RELATED MOLECULES.                                                   
+ 290   SMTRY1   1  1.000000  0.000000  0.000000        0.00000            
+ 290   SMTRY2   1  0.000000  1.000000  0.000000        0.00000            
+ 290   SMTRY3   1  0.000000  0.000000  1.000000        0.00000            
+ 290   SMTRY1   2 -1.000000  0.000000  0.000000        0.00000            
+ 290   SMTRY2   2  0.000000  1.000000  0.000000       75.64500            
+ 290   SMTRY3   2  0.000000  0.000000 -1.000000        0.00000            
+ 290                                                                      
+ 290 REMARK: NULL                                                         
+ 300                                                                      
+ 300 BIOMOLECULE: 1, 2                                                    
+ 300 SEE REMARK 350 FOR THE AUTHOR PROVIDED AND/OR PROGRAM                
+ 300 GENERATED ASSEMBLY INFORMATION FOR THE STRUCTURE IN                  
+ 300 THIS ENTRY. THE REMARK MAY ALSO PROVIDE INFORMATION ON               
+ 300 BURIED SURFACE AREA.                                                 
+ 300 REMARK: THE ASYMMETRIC UNIT IS COMPLETE AND THE BIOLOGICAL UNIT IS   
+ 300 A DIMER.                                                             
+ 350                                                                      
+ 350 COORDINATES FOR A COMPLETE MULTIMER REPRESENTING THE KNOWN           
+ 350 BIOLOGICALLY SIGNIFICANT OLIGOMERIZATION STATE OF THE                
+ 350 MOLECULE CAN BE GENERATED BY APPLYING BIOMT TRANSFORMATIONS          
+ 350 GIVEN BELOW.  BOTH NON-CRYSTALLOGRAPHIC AND                          
+ 350 CRYSTALLOGRAPHIC OPERATIONS ARE GIVEN.                               
+ 350                                                                      
+ 350 BIOMOLECULE: 1                                                       
+ 350 AUTHOR DETERMINED BIOLOGICAL UNIT: DIMERIC                           
+ 350 SOFTWARE DETERMINED QUATERNARY STRUCTURE: DIMERIC                    
+ 350 SOFTWARE USED: PISA                                                  
+ 350 TOTAL BURIED SURFACE AREA: 6070 ANGSTROM**2                          
+ 350 SURFACE AREA OF THE COMPLEX: 22050 ANGSTROM**2                       
+ 350 CHANGE IN SOLVENT FREE ENERGY: 31.0 KCAL/MOL                         
+ 350 APPLY THE FOLLOWING TO CHAINS: A, B                                  
+ 350   BIOMT1   1  1.000000  0.000000  0.000000        0.00000            
+ 350   BIOMT2   1  0.000000  1.000000  0.000000        0.00000            
+ 350   BIOMT3   1  0.000000  0.000000  1.000000        0.00000            
+ 350                                                                      
+ 350 BIOMOLECULE: 2                                                       
+ 350 AUTHOR DETERMINED BIOLOGICAL UNIT: DIMERIC                           
+ 350 SOFTWARE DETERMINED QUATERNARY STRUCTURE: DIMERIC                    
+ 350 SOFTWARE USED: PISA                                                  
+ 350 TOTAL BURIED SURFACE AREA: 3660 ANGSTROM**2                          
+ 350 SURFACE AREA OF THE COMPLEX: 22400 ANGSTROM**2                       
+ 350 CHANGE IN SOLVENT FREE ENERGY: 6.0 KCAL/MOL                          
+ 350 APPLY THE FOLLOWING TO CHAINS: C, D                                  
+ 350   BIOMT1   1  1.000000  0.000000  0.000000        0.00000            
+ 350   BIOMT2   1  0.000000  1.000000  0.000000        0.00000            
+ 350   BIOMT3   1  0.000000  0.000000  1.000000        0.00000            
+ 465                                                                      
+ 465 MISSING RESIDUES                                                     
+ 465 THE FOLLOWING RESIDUES WERE NOT LOCATED IN THE                       
+ 465 EXPERIMENT. (M=MODEL NUMBER; RES=RESIDUE NAME; C=CHAIN               
+ 465 IDENTIFIER; SSSEQ=SEQUENCE NUMBER; I=INSERTION CODE.)                
+ 465                                                                      
+ 465   M RES C SSSEQI                                                     
+ 465     MET A     1                                                      
+ 465     GLU A     2                                                      
+ 465     ASP A     3                                                      
+ 465     ASP A     4                                                      
+ 465     LYS A   277                                                      
+ 465     ALA A   278                                                      
+ 465     LYS A   279                                                      
+ 465     ILE A   280                                                      
+ 465     MET B     1                                                      
+ 465     GLU B     2                                                      
+ 465     ASP B     3                                                      
+ 465     ASP B     4                                                      
+ 465     LYS B   277                                                      
+ 465     ALA B   278                                                      
+ 465     LYS B   279                                                      
+ 465     ILE B   280                                                      
+ 465     MET C     1                                                      
+ 465     GLU C     2                                                      
+ 465     ASP C     3                                                      
+ 465     SER C    52                                                      
+ 465     GLY C    53                                                      
+ 465     LYS C    54                                                      
+ 465     SER C    55                                                      
+ 465     GLN C    56                                                      
+ 465     ASN C    57                                                      
+ 465     SER C    58                                                      
+ 465     PHE C    59                                                      
+ 465     ALA C    60                                                      
+ 465     LYS C    61                                                      
+ 465     LEU C    62                                                      
+ 465     LEU C    63                                                      
+ 465     ARG C    64                                                      
+ 465     ASN C    65                                                      
+ 465     PHE C    66                                                      
+ 465     ASN C    67                                                      
+ 465     PRO C    68                                                      
+ 465     MET C    69                                                      
+ 465     LEU C    70                                                      
+ 465     LEU C    71                                                      
+ 465     LYS C   103                                                      
+ 465     GLY C   104                                                      
+ 465     THR C   105                                                      
+ 465     ASN C   106                                                      
+ 465     GLY C   275                                                      
+ 465     ASP C   276                                                      
+ 465     LYS C   277                                                      
+ 465     ALA C   278                                                      
+ 465     LYS C   279                                                      
+ 465     ILE C   280                                                      
+ 465     MET D     1                                                      
+ 465     GLU D     2                                                      
+ 465     ASP D     3                                                      
+ 465     LYS D   277                                                      
+ 465     ALA D   278                                                      
+ 465     LYS D   279                                                      
+ 465     ILE D   280                                                      
+ 480                                                                      
+ 480 ZERO OCCUPANCY ATOM                                                  
+ 480 THE FOLLOWING RESIDUES HAVE ATOMS MODELED WITH ZERO                  
+ 480 OCCUPANCY. THE LOCATION AND PROPERTIES OF THESE ATOMS                
+ 480 MAY NOT BE RELIABLE. (M=MODEL NUMBER; RES=RESIDUE NAME;              
+ 480 C=CHAIN IDENTIFIER; SSEQ=SEQUENCE NUMBER; I=INSERTION CODE):         
+ 480   M RES C SSEQI ATOMS                                                
+ 480     LYS A   54   CG   CD   CE   NZ                                   
+ 480     LYS A   92   CE   NZ                                             
+ 480     LYS A  141   CD   CE   NZ                                        
+ 480     LYS A  158   CE   NZ                                             
+ 480     ASP A  276   CB   CG   OD1  OD2                                  
+ 480     LYS B   26   CD   CE   NZ                                        
+ 480     LYS B   54   CG   CD   CE   NZ                                   
+ 480     LYS B   92   CE   NZ                                             
+ 480     LYS B  114   CE   NZ                                             
+ 480     LYS B  119   CD   CE   NZ                                        
+ 480     LYS B  158   CD   CE   NZ                                        
+ 480     LYS B  197   NZ                                                  
+ 480     LYS B  200   CD   CE   NZ                                        
+ 480     LYS B  246   NZ                                                  
+ 480     ASP B  249   CB   CG   OD1  OD2                                  
+ 480     ASP B  250   CG   OD1  OD2                                       
+ 480     ARG C    8   CD   NE   CZ   NH1  NH2                             
+ 480     LYS C   26   CE   NZ                                             
+ 480     LYS C   92   CE   NZ                                             
+ 480     PHE C  132   CG   CD1  CD2  CE1  CE2  CZ                         
+ 480     ILE C  133   CB   CG1  CG2  CD1                                  
+ 480     ARG C  134   CG   CD   NE   CZ   NH1  NH2                        
+ 480     ASN C  135   CG   OD1  ND2                                       
+ 480     GLN C  137   CB   CG   CD   OE1  NE2                             
+ 480     ASP C  139   CG   OD1  OD2                                       
+ 480     LYS C  141   CG   CD   CE   NZ                                   
+ 480     LYS C  158   CB   CG   CD   CE   NZ                              
+ 480     LYS C  197   NZ                                                  
+ 480     LYS C  246   CE   NZ                                             
+ 480     ASP C  249   CG   OD1  OD2                                       
+ 480     LYS D   54   CG   CD   CE   NZ                                   
+ 480     LYS D   92   CE   NZ                                             
+ 480     LYS D  114   NZ                                                  
+ 480     LYS D  119   CG   CD   CE   NZ                                   
+ 480     LYS D  194   CD   CE   NZ                                        
+ 480     LYS D  197   CD   CE   NZ                                        
+ 480     LYS D  246   NZ                                                  
+ 480     ASP D  249   CG   OD1  OD2                                       
+ 480     ASP D  250   CG   OD1  OD2                                       
+ 500                                                                      
+ 500 GEOMETRY AND STEREOCHEMISTRY                                         
+ 500 SUBTOPIC: COVALENT BOND LENGTHS                                      
+ 500                                                                      
+ 500 THE STEREOCHEMICAL PARAMETERS OF THE FOLLOWING RESIDUES              
+ 500 HAVE VALUES WHICH DEVIATE FROM EXPECTED VALUES BY MORE               
+ 500 THAN 6*RMSD (M=MODEL NUMBER; RES=RESIDUE NAME; C=CHAIN               
+ 500 IDENTIFIER; SSEQ=SEQUENCE NUMBER; I=INSERTION CODE).                 
+ 500                                                                      
+ 500 STANDARD TABLE:                                                      
+ 500 FORMAT: (10X,I3,1X,2(A3,1X,A1,I4,A1,1X,A4,3X),1X,F6.3)               
+ 500                                                                      
+ 500 EXPECTED VALUES PROTEIN: ENGH AND HUBER, 1999                        
+ 500 EXPECTED VALUES NUCLEIC ACID: CLOWNEY ET AL 1996                     
+ 500                                                                      
+ 500  M RES CSSEQI ATM1   RES CSSEQI ATM2   DEVIATION                     
+ 500    LYS B  54   CB    LYS B  54   CG     -0.188                       
+ 500    LYS B 114   CD    LYS B 114   CE     -0.170                       
+ 500    LYS B 158   CG    LYS B 158   CD     -0.222                       
+ 500    ARG C   8   CG    ARG C   8   CD     -0.203                       
+ 500    LYS C  26   CD    LYS C  26   CE     -0.176                       
+ 500    PHE C 132   CB    PHE C 132   CG      0.103                       
+ 500    ASN C 135   CB    ASN C 135   CG      0.149                       
+ 500    LYS D  54   CB    LYS D  54   CG     -0.260                       
+ 500    LYS D 114   CE    LYS D 114   NZ     -0.155                       
+ 500    LYS D 119   CB    LYS D 119   CG     -0.178                       
+ 500    ASP D 250   CB    ASP D 250   CG     -0.185                       
+ 500                                                                      
+ 500 REMARK: NULL                                                         
+ 500                                                                      
+ 500 GEOMETRY AND STEREOCHEMISTRY                                         
+ 500 SUBTOPIC: COVALENT BOND ANGLES                                       
+ 500                                                                      
+ 500 THE STEREOCHEMICAL PARAMETERS OF THE FOLLOWING RESIDUES              
+ 500 HAVE VALUES WHICH DEVIATE FROM EXPECTED VALUES BY MORE               
+ 500 THAN 6*RMSD (M=MODEL NUMBER; RES=RESIDUE NAME; C=CHAIN               
+ 500 IDENTIFIER; SSEQ=SEQUENCE NUMBER; I=INSERTION CODE).                 
+ 500                                                                      
+ 500 STANDARD TABLE:                                                      
+ 500 FORMAT: (10X,I3,1X,A3,1X,A1,I4,A1,3(1X,A4,2X),12X,F5.1)              
+ 500                                                                      
+ 500 EXPECTED VALUES PROTEIN: ENGH AND HUBER, 1999                        
+ 500 EXPECTED VALUES NUCLEIC ACID: CLOWNEY ET AL 1996                     
+ 500                                                                      
+ 500  M RES CSSEQI ATM1   ATM2   ATM3                                     
+ 500    ASP A 172   CB  -  CG  -  OD2 ANGL. DEV. =   5.8 DEGREES          
+ 500    ASP B  11   CB  -  CG  -  OD2 ANGL. DEV. =   8.0 DEGREES          
+ 500    LYS B  54   CA  -  CB  -  CG  ANGL. DEV. =  20.7 DEGREES          
+ 500    ASP B 172   CB  -  CG  -  OD2 ANGL. DEV. =   5.5 DEGREES          
+ 500    ARG B 229   NE  -  CZ  -  NH1 ANGL. DEV. =   3.2 DEGREES          
+ 500    ARG B 229   NE  -  CZ  -  NH2 ANGL. DEV. =  -4.5 DEGREES          
+ 500    ASP C  13   CB  -  CG  -  OD2 ANGL. DEV. =   6.2 DEGREES          
+ 500    GLN C 137   CB  -  CA  -  C   ANGL. DEV. =  15.7 DEGREES          
+ 500    GLN C 137   N   -  CA  -  CB  ANGL. DEV. = -13.9 DEGREES          
+ 500    ASP C 139   N   -  CA  -  C   ANGL. DEV. =  23.9 DEGREES          
+ 500    ASP C 145   CB  -  CG  -  OD2 ANGL. DEV. =   5.7 DEGREES          
+ 500    ASP C 172   CB  -  CG  -  OD2 ANGL. DEV. =   6.2 DEGREES          
+ 500    ASP C 249   CB  -  CG  -  OD1 ANGL. DEV. =  -5.7 DEGREES          
+ 500    ASP C 249   CB  -  CG  -  OD2 ANGL. DEV. =  10.9 DEGREES          
+ 500    ASP C 250   CB  -  CG  -  OD2 ANGL. DEV. =   6.0 DEGREES          
+ 500    LYS D 194   CB  -  CG  -  CD  ANGL. DEV. =  16.3 DEGREES          
+ 500                                                                      
+ 500 REMARK: NULL                                                         
+ 500                                                                      
+ 500 GEOMETRY AND STEREOCHEMISTRY                                         
+ 500 SUBTOPIC: TORSION ANGLES                                             
+ 500                                                                      
+ 500 TORSION ANGLES OUTSIDE THE EXPECTED RAMACHANDRAN REGIONS:            
+ 500 (M=MODEL NUMBER; RES=RESIDUE NAME; C=CHAIN IDENTIFIER;               
+ 500 SSEQ=SEQUENCE NUMBER; I=INSERTION CODE).                             
+ 500                                                                      
+ 500 STANDARD TABLE:                                                      
+ 500 FORMAT:(10X,I3,1X,A3,1X,A1,I4,A1,4X,F7.2,3X,F7.2)                    
+ 500                                                                      
+ 500 EXPECTED VALUES: GJ KLEYWEGT AND TA JONES (1996). PHI/PSI-           
+ 500 CHOLOGY: RAMACHANDRAN REVISITED. STRUCTURE 4, 1395 - 1400            
+ 500                                                                      
+ 500  M RES CSSEQI        PSI       PHI                                   
+ 500    PHE A 154       58.27     36.41                                   
+ 500    ASN A 184      124.30    -39.38                                   
+ 500    LYS A 197       28.85     83.58                                   
+ 500    ASN B 184      122.34    -38.01                                   
+ 500    ILE B 188      -36.29   -131.21                                   
+ 500    GLN C 137       66.47     17.62                                   
+ 500    ASP C 139      171.71    -40.19                                   
+ 500    ILE C 188      -39.70   -144.39                                   
+ 500    SER D 248     -179.86    179.46                                   
+ 500                                                                      
+ 500 REMARK: NULL                                                         
+ 615                                                                      
+ 615 ZERO OCCUPANCY ATOM                                                  
+ 615 THE FOLLOWING RESIDUES HAVE ATOMS MODELED WITH ZERO                  
+ 615 OCCUPANCY. THE LOCATION AND PROPERTIES OF THESE ATOMS                
+ 615 MAY NOT BE RELIABLE. (M=MODEL NUMBER; RES=RESIDUE NAME;              
+ 615 C=CHAIN IDENTIFIER; SSEQ=SEQUENCE NUMBER; I=INSERTION CODE):         
+ 615   M RES C  SSEQI                                                     
+ 615     HDC D  3277                                                      
+ 800                                                                      
+ 800 SITE                                                                 
+ 800 SITE_IDENTIFIER: AC1                                                 
+ 800 EVIDENCE_CODE: SOFTWARE                                              
+ 800 SITE_DESCRIPTION: BINDING SITE FOR RESIDUE HDC A 1277                
+ 800                                                                      
+ 800 SITE_IDENTIFIER: AC2                                                 
+ 800 EVIDENCE_CODE: SOFTWARE                                              
+ 800 SITE_DESCRIPTION: BINDING SITE FOR RESIDUE HDC B 2277                
+ 800                                                                      
+ 800 SITE_IDENTIFIER: AC3                                                 
+ 800 EVIDENCE_CODE: SOFTWARE                                              
+ 800 SITE_DESCRIPTION: BINDING SITE FOR RESIDUE HDC D 3277                
+ 800                                                                      
+ 800 SITE_IDENTIFIER: AC4                                                 
+ 800 EVIDENCE_CODE: SOFTWARE                                              
+ 800 SITE_DESCRIPTION: BINDING SITE FOR RESIDUE EDO B 501                 
+ 800                                                                      
+ 800 SITE_IDENTIFIER: AC5                                                 
+ 800 EVIDENCE_CODE: SOFTWARE                                              
+ 800 SITE_DESCRIPTION: BINDING SITE FOR RESIDUE EDO B 502                 
+ 800                                                                      
+ 800 SITE_IDENTIFIER: AC6                                                 
+ 800 EVIDENCE_CODE: SOFTWARE                                              
+ 800 SITE_DESCRIPTION: BINDING SITE FOR RESIDUE EDO B 503                 
+ 800                                                                      
+ 800 SITE_IDENTIFIER: AC7                                                 
+ 800 EVIDENCE_CODE: SOFTWARE                                              
+ 800 SITE_DESCRIPTION: BINDING SITE FOR RESIDUE EDO A 504                 
+ 900                                                                      
+ 900 RELATED ENTRIES                                                      
+ 900 RELATED ID: 1PN2   RELATED DB: PDB                                   
+ 900 THE APO FORM OF THE SAME PROTEIN.                                    
+
+>  <DBREF>
+ 1PN4 A    1   280  UNP    P22414   FOX2_CANTR     627    906             
+ 1PN4 B    1   280  UNP    P22414   FOX2_CANTR     627    906             
+ 1PN4 C    1   280  UNP    P22414   FOX2_CANTR     627    906             
+ 1PN4 D    1   280  UNP    P22414   FOX2_CANTR     627    906             
+
+>  <SEQADV>
+ 1PN4 MET A    1  UNP  P22414    GLU   627 ENGINEERED MUTATION            
+ 1PN4 GLN A  187  UNP  P22414    HIS   813 ENGINEERED MUTATION            
+ 1PN4 MET B    1  UNP  P22414    GLU   627 ENGINEERED MUTATION            
+ 1PN4 GLN B  187  UNP  P22414    HIS   813 ENGINEERED MUTATION            
+ 1PN4 MET C    1  UNP  P22414    GLU   627 ENGINEERED MUTATION            
+ 1PN4 GLN C  187  UNP  P22414    HIS   813 ENGINEERED MUTATION            
+ 1PN4 MET D    1  UNP  P22414    GLU   627 ENGINEERED MUTATION            
+ 1PN4 GLN D  187  UNP  P22414    HIS   813 ENGINEERED MUTATION            
+
+>  <HET>
+ HDC  A1277      60                                                       
+ EDO  A 504       4                                                       
+ HDC  B2277      60                                                       
+ EDO  B 501       4                                                       
+ EDO  B 502       4                                                       
+ EDO  B 503       4                                                       
+ HDC  D3277      60                                                       
+
+>  <HETNAM>
+     HDC 3R-HYDROXYDECANOYL-COENZYME A                                    
+     EDO 1,2-ETHANEDIOL                                                   
+
+>  <HETSYN>
+     HDC 3R-HYDROXYDECANOYL-COA                                           
+     EDO ETHYLENE GLYCOL                                                  
+
+>  <FORMUL>
+   5  HDC    3(C31 H54 N7 O18 P3 S)                                       
+   6  EDO    4(C2 H6 O2)                                                  
+  12  HOH   *465(H2 O)                                                    
+
+>  <CISPEP>
+   1 TRP A   83    PRO A   84          0        -4.94                     
+   2 TRP B   83    PRO B   84          0        -2.91                     
+   3 TRP C   83    PRO C   84          0        -7.39                     
+   4 TRP D   83    PRO D   84          0        -7.32                     
+
+>  <SITE>
+   1 AC1 22 ASN A  57  LEU A  71  LEU A  72  HIS A  73                    
+   2 AC1 22 GLY A  74  LYS A 103  TYR A 131  PHE A 132                    
+   3 AC1 22 ASP A 182  ASN A 184  GLN A 187  HIS A 204                    
+   4 AC1 22 GLY A 205  ARG A 229  PHE A 230  THR A 231                    
+   5 AC1 22 GLY A 232  ILE A 233  EDO A 504  HOH A1278                    
+   6 AC1 22 HOH A1336  HOH A1408                                          
+   1 AC2 26 THR B  49  GLN B  56  ASN B  57  LEU B  71                    
+   2 AC2 26 HIS B  73  GLY B  74  GLU B  75  LYS B 103                    
+   3 AC2 26 TYR B 131  PHE B 132  ASP B 182  ASN B 184                    
+   4 AC2 26 GLN B 187  ILE B 202  HIS B 204  GLY B 205                    
+   5 AC2 26 ARG B 229  PHE B 230  THR B 231  GLY B 232                    
+   6 AC2 26 ILE B 233  EDO B 501  HOH B2304  HOH B2306                    
+   7 AC2 26 HOH B2406  HOH B2407                                          
+   1 AC3 17 HIS D  73  GLY D  74  GLU D  75  LYS D 103                    
+   2 AC3 17 VAL D 108  PHE D 132  ASP D 182  ASN D 184                    
+   3 AC3 17 GLN D 187  GLY D 205  ARG D 229  PHE D 230                    
+   4 AC3 17 THR D 231  GLY D 232  ILE D 233  HOH D3283                    
+   5 AC3 17 HOH D3299                                                     
+   1 AC4  5 PRO B  68  ASN B 184  HDC B2277  HOH B2295                    
+   2 AC4  5 HOH B2316                                                     
+   1 AC5  5 GLU B  75  THR B 151  ASN B 152  GLN B 153                    
+   2 AC5  5 LYS B 227                                                     
+   1 AC6  2 GLN B  56  ASN B  57                                          
+   1 AC7  5 PRO A  68  ASN A 184  HDC A1277  HOH A1311                    
+   2 AC7  5 HOH A1339                                                     
+
+>  <ORIGX1>
+      1.000000  0.000000  0.000000        0.00000                         
+
+>  <ORIGX2>
+      0.000000  1.000000  0.000000        0.00000                         
+
+>  <ORIGX3>
+      0.000000  0.000000  1.000000        0.00000                         
+
+>  <SCALE1>
+      0.020559  0.000000  0.000179        0.00000                         
+
+>  <SCALE2>
+      0.000000  0.006610  0.000000        0.00000                         
+
+>  <SCALE3>
+      0.000000  0.000000  0.012252        0.00000                         
+
+$$$$
